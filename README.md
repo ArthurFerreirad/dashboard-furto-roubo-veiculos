@@ -17,6 +17,8 @@ Filtros disponíveis: tipo de ocorrência, região do Brasil, UF e mês. O mapa 
 - Mesmo ajustando pela população, SP lidera: **148,3** por 100 mil habitantes, contra 79,7 em MG e 74,1 no RJ. As menores taxas são AP (22,7), SE (26,1) e PA (26,3).
 - **Outubro** foi o mês com mais registros (16.694) e **junho** o com menos (14.336).
 
+> São ocorrências *registradas*. Diferenças na forma de registrar e classificar entre os estados podem influenciar a comparação, então os números não medem, sozinhos, "onde mais se furta".
+
 ## Capturas
 ![Painel filtrado por SP](prints/painel_sp.jpg)
 ![Painel filtrado pelo Sudeste](prints/painel_sudeste.jpg)
@@ -24,8 +26,6 @@ Filtros disponíveis: tipo de ocorrência, região do Brasil, UF e mês. O mapa 
 ## Como abrir o painel
 
 O arquivo `dashboard_seguranca.pbix` abre no **Power BI Desktop** (gratuito, só para Windows). As tabelas já tratadas estão dentro do arquivo, então não é preciso rodar os scripts só para ver o painel. Quem não tem o Power BI Desktop pode ver as imagens da seção "Capturas".
-
-> São ocorrências *registradas*. Diferenças na forma de registrar e classificar entre os estados podem influenciar a comparação, então os números não medem, sozinhos, "onde mais se furta".
 
 ## Fontes de dados
 - **Sinesp / Ministério da Justiça e Segurança Pública:** base de ocorrências criminais (VDE 2026). https://www.gov.br/mj/pt-br/acesso-a-informacao/dados-abertos/ocorrencias-criminais-sinesp
