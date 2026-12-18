@@ -2,7 +2,7 @@
 
 Painel em Power BI, com tratamento de dados em Python, sobre furto e roubo de veículos e roubo de carga nos estados brasileiros, de janeiro a outubro de 2026.
 
-![Painel geral](prints/painel_geral.png)
+![Painel geral](prints/painel_geral.jpg)
 
 ## Perguntas que o painel responde
 1. Como as ocorrências evoluíram mês a mês?
@@ -16,6 +16,10 @@ Filtros disponíveis: tipo de ocorrência, região do Brasil, UF e mês. O mapa 
 - **São Paulo** concentra cerca de **45%** do total (68.461 ocorrências).
 - Mesmo ajustando pela população, SP lidera: **148,3** por 100 mil habitantes, contra 79,7 em MG e 74,1 no RJ. As menores taxas são AP (22,7), SE (26,1) e PA (26,3).
 - **Outubro** foi o mês com mais registros (16.694) e **junho** o com menos (14.336).
+
+- ## Capturas
+![Painel filtrado por SP](prints/painel_sp.jpg)
+![Painel filtrado pelo Sudeste](prints/painel_sudeste.jpg)
 
 > São ocorrências *registradas*. Diferenças na forma de registrar e classificar entre os estados podem influenciar a comparação, então os números não medem, sozinhos, "onde mais se furta".
 
